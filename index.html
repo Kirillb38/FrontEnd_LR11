@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Вивчення англійської мови</h1>
+        
+        <div class="github-link">
+            <a href="https://github.com/Kirillb38/FrontEnd_LR11" target="_blank" rel="noopener noreferrer">
+                📁 Переглянути код на GitHub
+            </a>
+        </div>
+        
+        <div class="stats">
+            <div class="stat-item">
+                <div>Крок</div>
+                <div class="stat-value" id="current-step">1/10</div>
+            </div>
+            <div class="stat-item">
+                <div>Правильні</div>
+                <div class="stat-value" id="correct-count">0</div>
+            </div>
+            <div class="stat-item">
+                <div>Неправильні</div>
+                <div class="stat-value" id="incorrect-count">0</div>
+            </div>
+        </div>
+        
+        <div class="card-container">
+            <div class="card">
+                <div class="card-face card-front">
+                    <div class="word" id="word-to-translate">apple</div>
+                    <p>Натисніть на картку, щоб перевірити переклад</p>
+                </div>
+                <div class="card-face card-back">
+                    <div class="word" id="correct-translation">яблуко</div>
+                    <div class="feedback" id="feedback"></div>
+                </div>
+            </div>
+        </div>
+        
+        <input type="text" class="translation-input" id="translation-input" placeholder="Введіть переклад...">
+        
+        <div class="controls">
+            <button class="btn btn-next" id="next-btn">Наступне слово</button>
+            <button class="btn btn-restart" id="restart-btn">Почати знову</button>
+        </div>
+        
+    </div>
+    
+    <div class="modal" id="results-modal">
+        <div class="modal-content">
+            <h2>Результати навчання</h2>
+            <div class="knowledge-level" id="knowledge-level">Початківець</div>
+            <div class="progress-bar">
+                <div class="progress" id="progress-bar" style="width: 0%"></div>
+            </div>
+            <p>Ви правильно переклали <span id="final-correct">0</span> з <span id="total-words">10</span> слів</p>
+            <button class="btn" id="close-modal">Закрити</button>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
